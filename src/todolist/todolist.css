@@ -1,0 +1,70 @@
+
+h1 {
+  font-size: 42px;
+}
+
+form {
+  display: flex;
+  gap: 4px;
+  margin: 16px 0;
+}
+
+form input {
+  padding: 4px;
+  border: none;
+  border-bottom: 1px solid #ccc
+}
+
+form input:focus {
+  outline: none;
+  border-bottom: 1px solid #000;
+}
+
+form button {
+  color: white;
+  background: var(--cinza);
+  border: none;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 30px;
+}
+
+section ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+section ul li {
+  padding: 10px;
+  border: 1px solid var(--cinza);
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+}
+
+section ul li div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+section ul li input {
+  border: 1px solid var(--cinza);
+  width: 20px;
+  height: 20px;
+}
+
+section ul li button {
+  background: none;
+  border: none;
+  color: var(--cinza);
+  border-radius: 4px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+section ul li.done {
+  text-decoration: line-through;
+  color: var(--cinza);
+}
